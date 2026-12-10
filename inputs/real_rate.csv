@@ -4583,3 +4583,9 @@ date,entity,metric,value,unit,release_id,data_status,validated
 2026-09,real_rate,chg_1y,0.00173892,decimal,public_2026-12-10,real,FALSE
 2026-09,real_rate,percentile,0.371429,fraction,public_2026-12-10,real,FALSE
 2026-09,real_rate,level_core,0.0242321,decimal,public_2026-12-10,real,FALSE
+2026-11,real_rate,level,0.0123433,decimal,public_2026-12-10,real,FALSE
+2026-11,real_rate,z_score,-0.232652,sd,public_2026-12-10,real,FALSE
+2026-11,real_rate,chg_3m,-0.000969345,decimal,public_2026-12-10,real,FALSE
+2026-11,real_rate,chg_1y,-0.0016311,decimal,public_2026-12-10,real,FALSE
+2026-11,real_rate,percentile,0.323529,fraction,public_2026-12-10,real,FALSE
+2026-11,real_rate,level_core,0.0204003,decimal,public_2026-12-10,real,FALSE

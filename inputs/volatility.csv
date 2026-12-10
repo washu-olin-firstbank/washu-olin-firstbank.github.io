@@ -2357,10 +2357,10 @@ date,entity,metric,value,unit,release_id,data_status,validated
 2026-11,volatility,chg_1y,3.95526,index,public_2026-12-10,real,FALSE
 2026-11,volatility,z_score_standard,0.755416,sd,public_2026-12-10,real,FALSE
 2026-11,volatility,percentile,0.833333,fraction,public_2026-12-10,real,FALSE
-2026-12-08,volatility,level,20.4183,index,public_2026-12-10,real,FALSE
-2026-12-08,volatility,z_score,0.458112,sd,public_2026-12-10,real,FALSE
-2026-12-08,volatility,chg_3m,4.64288,index,public_2026-12-10,real,FALSE
-2026-12-08,volatility,chg_1y,4.87015,index,public_2026-12-10,real,FALSE
-2026-12-08,volatility,z_score_standard,0.248775,sd,public_2026-12-10,real,FALSE
-2026-12-08,volatility,percentile,0.716667,fraction,public_2026-12-10,real,FALSE
-2026-12-08,volatility,mtd_days,6,days,public_2026-12-10,real,FALSE
+2026-12-09,volatility,level,20.4629,index,public_2026-12-10,real,FALSE
+2026-12-09,volatility,z_score,0.470357,sd,public_2026-12-10,real,FALSE
+2026-12-09,volatility,chg_3m,4.6874,index,public_2026-12-10,real,FALSE
+2026-12-09,volatility,chg_1y,4.91468,index,public_2026-12-10,real,FALSE
+2026-12-09,volatility,z_score_standard,0.255438,sd,public_2026-12-10,real,FALSE
+2026-12-09,volatility,percentile,0.725,fraction,public_2026-12-10,real,FALSE
+2026-12-09,volatility,mtd_days,7,days,public_2026-12-10,real,FALSE

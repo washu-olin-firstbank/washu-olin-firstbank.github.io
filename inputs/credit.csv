@@ -2249,9 +2249,9 @@ date,entity,metric,value,unit,release_id,data_status,validated
 2026-11,credit,chg_3m,-0.00085589,decimal,public_2026-12-10,real,FALSE
 2026-11,credit,chg_1y,-0.00217018,decimal,public_2026-12-10,real,FALSE
 2026-11,credit,percentile,0.108333,fraction,public_2026-12-10,real,FALSE
-2026-12-08,credit,level,0.0155,decimal,public_2026-12-10,real,FALSE
-2026-12-08,credit,z_score,-1.13117,sd,public_2026-12-10,real,FALSE
-2026-12-08,credit,chg_3m,0.000685714,decimal,public_2026-12-10,real,FALSE
-2026-12-08,credit,chg_1y,-0.00204545,decimal,public_2026-12-10,real,FALSE
-2026-12-08,credit,percentile,0.116667,fraction,public_2026-12-10,real,FALSE
-2026-12-08,credit,mtd_days,6,days,public_2026-12-10,real,FALSE
+2026-12-09,credit,level,0.0155286,decimal,public_2026-12-10,real,FALSE
+2026-12-09,credit,z_score,-1.12374,sd,public_2026-12-10,real,FALSE
+2026-12-09,credit,chg_3m,0.000714286,decimal,public_2026-12-10,real,FALSE
+2026-12-09,credit,chg_1y,-0.00201688,decimal,public_2026-12-10,real,FALSE
+2026-12-09,credit,percentile,0.116667,fraction,public_2026-12-10,real,FALSE
+2026-12-09,credit,mtd_days,7,days,public_2026-12-10,real,FALSE

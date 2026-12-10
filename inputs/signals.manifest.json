@@ -1,23 +1,23 @@
 {
  "format": "team5-signals/1",
  "release_id": "public_2026-12-10",
- "build_id": "c281f61ab424",
- "fingerprint": "c281f61ab4248114037348938be9e007623f2bf8d44053c36e2f9395c0b90942",
- "built_at_utc": "2026-12-10T04:45:54Z",
+ "build_id": "84130d16c1ee",
+ "fingerprint": "84130d16c1eec14ab40ce6d6608370aa7cc355b6bd5fce7297cbdf1c56ce2d38",
+ "built_at_utc": "2026-12-10T23:33:19Z",
  "code": {
   "engine": "macro_engines.py",
   "engine_sha256": "832ca854265a0de0e847c3647ce92ace67c460861e6b97eaa20ab8fd2efa6f38",
-  "git_commit": "63b7f04c2078d7b9e9820c2746eecb81ec02e92f",
+  "git_commit": "e903682167efcf89aff1cb0de43b4a4c010d757d",
   "changed_since_commit": false,
   "python": "3.12.16",
   "pandas": "3.1.2"
  },
  "run": {
-  "run_id": "48474375807",
+  "run_id": "48673182034",
   "run_attempt": "1",
-  "repository": "Jian-Chen998/team5-macro-dashboard",
+  "repository": "washu-olin-firstbank/washu-olin-firstbank.github.io",
   "workflow": "Refresh signals",
-  "event": "schedule"
+  "event": "workflow_dispatch"
  },
  "options": {
   "public": true,
@@ -27,13 +27,13 @@
  "inputs": {
   "macro_monthly": {
    "name": "macro_monthly.csv",
-   "sha256": "5f6d6876008448e20940e668933288784ef6e93b5f2c2e4915869bc649932f4a",
-   "bytes": 377850
+   "sha256": "6b96139dee1eb179ebf9cd2c7638d53712216293c1ce5f2c6ebfaa8afa7e5361",
+   "bytes": 377910
   },
   "macro_mtd": {
    "name": "macro_mtd.csv",
-   "sha256": "7efd697220dc260bd80b84d4f625b15d6151deb01063cdc21e39db4b62de4a07",
-   "bytes": 2018
+   "sha256": "7956a3d680e628178fd6d99d7918090743451a77a3476c05db4e0c6ac1fadfe4",
+   "bytes": 2304
   }
  },
  "pull": {
@@ -58,73 +58,73 @@
   "files": {
    "fred_DGS10.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "e4bd4ce852e6c48d1e7e207351c6de788c6f4ea123f84b377e415b43bcd8aad7",
-    "bytes": 269675
+    "retrieved_at_utc": "2026-12-10T23:31:50Z",
+    "sha256": "580f70a326bb7436ba5efb088737273a24d808b4d144912a345ccaa31a67e8cd",
+    "bytes": 269691
    },
    "fred_DGS2.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "652b8ae45345288a583ca435fd0832eda9a6f8969422434aa914522e7fbc729b",
-    "bytes": 209848
+    "retrieved_at_utc": "2026-12-10T23:32:00Z",
+    "sha256": "fac73db59f5bbd2c6ae07de7ed959fc75487079bc3fe88ab42a5b3222af06d2d",
+    "bytes": 209864
    },
    "fred_DFII10.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "f57bc8a342f6513dd086dd2ab6eb9b1185853a426bd667d8f547d26cbc5eb665",
-    "bytes": 99855
+    "retrieved_at_utc": "2026-12-10T23:32:09Z",
+    "sha256": "c0c7d1e9184a23cbc0cd1995ab0508563f51384140843c0482ec44f14ad5f0c0",
+    "bytes": 99871
    },
    "fred_CPIAUCSL.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
-    "bytes": 17782
+    "retrieved_at_utc": "2026-12-10T23:32:19Z",
+    "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080",
+    "bytes": 17801
    },
    "fred_CPILFESL.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "b9f2504703e841cc721242ffab7c638f2e26a97baec9783502c8b606e352f58c",
-    "bytes": 15622
+    "retrieved_at_utc": "2026-12-10T23:32:29Z",
+    "sha256": "abff017b57d7cae6951060865e5ea43a15ce17375b9a3573f1c89b8c5ccd925c",
+    "bytes": 15641
    },
    "fred_VIXCLS.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "4fef37135ee933d66d4978e4bdd9bef7d244fa57662db65d1d4e0358872aa4e3",
-    "bytes": 162258
+    "retrieved_at_utc": "2026-12-10T23:32:38Z",
+    "sha256": "b93bb48156ed05023248c40da297eed6064221266a6fcadf54ee55c5bc9fb4e7",
+    "bytes": 162275
    },
    "fred_THREEFYTP10.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=THREEFYTP10",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
+    "retrieved_at_utc": "2026-12-10T23:32:49Z",
     "sha256": "9000e583901a39eab7abd692a9e2aff7128dc68dd818e2589ed0c21ca2f14db2",
     "bytes": 172099
    },
    "fred_BAA10Y.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "f5f2d61b038c69dd0463c2711ec7cbe570cd708a7c37536fd329393b0a4ec451",
-    "bytes": 169104
+    "retrieved_at_utc": "2026-12-10T23:32:59Z",
+    "sha256": "3e0682abf355c5a9f8197c573964ae47882ef52f16c9ebae924550950fb16e17",
+    "bytes": 169120
    },
    "fred_BAMLH0A0HYM2.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-    "retrieved_at_utc": "2026-12-10T04:45:52Z",
-    "sha256": "d8847dad27550c604721bcbb867f9edbee9aee8ffa5b4a48871f89d786b4faaf",
-    "bytes": 12686
+    "retrieved_at_utc": "2026-12-10T23:33:07Z",
+    "sha256": "a1bf2aeb63188aa74569e3ca07e056ca2d88d43761e456653bbc74709b64b71a",
+    "bytes": 12702
    },
    "fred_BAMLC0A0CM.csv": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-    "retrieved_at_utc": "2026-12-10T04:45:53Z",
-    "sha256": "145403b3bafabcac8ed00c55db46187507c4913ec3979c8d260fb224a3255b75",
-    "bytes": 12680
+    "retrieved_at_utc": "2026-12-10T23:33:17Z",
+    "sha256": "17f1fd61d76a6af2c59885c55cfa1f19c70d9bf2f72bd16272219709bc765f7d",
+    "bytes": 12696
    },
    "shiller_ie_data.xls": {
     "url": "https://img1.wsimg.com/blobby/go/e5e77e0b-59d1-44d9-ab25-4763ac982e53/downloads/0d0587e6-7cac-4f90-aca1-314aab25f4ae/ie_data.xls?ver=1796408277969",
-    "retrieved_at_utc": "2026-12-10T04:45:53Z",
+    "retrieved_at_utc": "2026-12-10T23:33:17Z",
     "sha256": "fff204626299078fb5ddfa31272739579de493f8e8a68efdf2ebcdc33578f447",
     "bytes": 1666560
    },
    "french_factors.zip": {
     "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
-    "retrieved_at_utc": "2026-12-10T04:45:53Z",
+    "retrieved_at_utc": "2026-12-10T23:33:18Z",
     "sha256": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba",
     "bytes": 13094
    }
@@ -134,48 +134,48 @@
     "file": "fred_DGS10.csv",
     "frequency": "daily",
     "first": "1962-01-02",
-    "last": "2026-12-08",
-    "count": 16218,
+    "last": "2026-12-09",
+    "count": 16219,
     "last_full_month": "2026-11"
    },
    "DGS2": {
     "file": "fred_DGS2.csv",
     "frequency": "daily",
     "first": "1976-06-01",
-    "last": "2026-12-08",
-    "count": 12626,
+    "last": "2026-12-09",
+    "count": 12627,
     "last_full_month": "2026-11"
    },
    "DFII10": {
     "file": "fred_DFII10.csv",
     "frequency": "daily",
     "first": "2003-01-02",
-    "last": "2026-12-08",
-    "count": 5987,
+    "last": "2026-12-09",
+    "count": 5988,
     "last_full_month": "2026-11"
    },
    "CPIAUCSL": {
     "file": "fred_CPIAUCSL.csv",
     "frequency": "monthly",
     "first": "1947-01-01",
-    "last": "2026-10-01",
-    "count": 957,
-    "last_full_month": "2026-10"
+    "last": "2026-11-01",
+    "count": 958,
+    "last_full_month": "2026-11"
    },
    "CPILFESL": {
     "file": "fred_CPILFESL.csv",
     "frequency": "monthly",
     "first": "1957-01-01",
-    "last": "2026-10-01",
-    "count": 837,
-    "last_full_month": "2026-10"
+    "last": "2026-11-01",
+    "count": 838,
+    "last_full_month": "2026-11"
    },
    "VIXCLS": {
     "file": "fred_VIXCLS.csv",
     "frequency": "daily",
     "first": "1990-01-02",
-    "last": "2026-12-08",
-    "count": 9334,
+    "last": "2026-12-09",
+    "count": 9335,
     "last_full_month": "2026-11"
    },
    "THREEFYTP10": {
@@ -190,24 +190,24 @@
     "file": "fred_BAA10Y.csv",
     "frequency": "daily",
     "first": "1986-01-02",
-    "last": "2026-12-08",
-    "count": 10233,
+    "last": "2026-12-09",
+    "count": 10234,
     "last_full_month": "2026-11"
    },
    "BAMLH0A0HYM2": {
     "file": "fred_BAMLH0A0HYM2.csv",
     "frequency": "daily",
     "first": "2023-12-11",
-    "last": "2026-12-08",
-    "count": 785,
+    "last": "2026-12-09",
+    "count": 786,
     "last_full_month": "2026-11"
    },
    "BAMLC0A0CM": {
     "file": "fred_BAMLC0A0CM.csv",
     "frequency": "daily",
     "first": "2023-12-11",
-    "last": "2026-12-08",
-    "count": 784,
+    "last": "2026-12-09",
+    "count": 785,
     "last_full_month": "2026-11"
    },
    "SHILLER_CAPE": {
@@ -240,16 +240,16 @@
  "signals": {
   "real_rate": {
    "file": "real_rate.csv",
-   "rows": 4584,
+   "rows": 4590,
    "first_month": "1962-01",
-   "last_full_month": "2026-09",
+   "last_full_month": "2026-11",
    "inputs_last_month": {
     "DGS10": "2026-11",
-    "CPIAUCSL": "2026-10",
-    "CPILFESL": "2026-10"
+    "CPIAUCSL": "2026-11",
+    "CPILFESL": "2026-11"
    },
    "provisional": null,
-   "sha256": "502361f9957091f9096cc8f42a9ec46a54429da44f55ede89bc175db9c4c5fcf"
+   "sha256": "03063a908ad0096de7d250fcee8c7523305412f32f89db9b5074ec8855ccce73"
   },
   "breakeven": {
    "file": "breakeven.csv",
@@ -261,22 +261,22 @@
     "DFII10": "2026-11"
    },
    "provisional": {
-    "date": "2026-12-08",
-    "mtd_days": 6,
+    "date": "2026-12-09",
+    "mtd_days": 7,
     "inputs_through": {
-     "DGS10": "2026-12-08",
-     "DFII10": "2026-12-08"
+     "DGS10": "2026-12-09",
+     "DFII10": "2026-12-09"
     },
     "inputs_days": {
-     "DGS10": 6,
-     "DFII10": 6
+     "DGS10": 7,
+     "DFII10": 7
     },
     "left_out_after_cutoff": {
      "DGS10": 0,
      "DFII10": 0
     }
    },
-   "sha256": "9865c1796569d761059ecb529b209c7a99d2a2d58dc8dd45d638845434b59908"
+   "sha256": "9e4d1b2f14c25bf724f4bbd4bd05957b70d93fc18c8c18d84c7f5579dba8cd7a"
   },
   "term_premium": {
    "file": "term_premium.csv",
@@ -299,20 +299,20 @@
     "DGS10": "2026-11"
    },
    "provisional": {
-    "date": "2026-12-08",
-    "mtd_days": 6,
+    "date": "2026-12-09",
+    "mtd_days": 7,
     "inputs_through": {
-     "DGS10": "2026-12-08"
+     "DGS10": "2026-12-09"
     },
     "inputs_days": {
-     "DGS10": 6
+     "DGS10": 7
     },
     "left_out_after_cutoff": {
      "DGS10": 0
     }
    },
    "cape_month": "2026-11",
-   "sha256": "b759725552ec10975ccbfa32e7f5c23876e3c071c0a9bd1a017abe8d087c04ba"
+   "sha256": "e2c3a177fbf53123f474da4d7829505c0559fcf2f866b7dae664ac0ffa9587df"
   },
   "volatility": {
    "file": "volatility.csv",
@@ -323,19 +323,19 @@
     "VIXCLS": "2026-11"
    },
    "provisional": {
-    "date": "2026-12-08",
-    "mtd_days": 6,
+    "date": "2026-12-09",
+    "mtd_days": 7,
     "inputs_through": {
-     "VIXCLS": "2026-12-08"
+     "VIXCLS": "2026-12-09"
     },
     "inputs_days": {
-     "VIXCLS": 6
+     "VIXCLS": 7
     },
     "left_out_after_cutoff": {
      "VIXCLS": 0
     }
    },
-   "sha256": "70440dda8f8bd64296c6274fa958941b0c7a5e27f6f7c475bbfc949c1edf5569"
+   "sha256": "9a88a8e9261533daad4f05af5fc7c3a090e029400850c47b4f37bb16ee9b4241"
   },
   "momentum": {
    "file": "momentum.csv",
@@ -359,22 +359,22 @@
     "DGS2": "2026-11"
    },
    "provisional": {
-    "date": "2026-12-08",
-    "mtd_days": 6,
+    "date": "2026-12-09",
+    "mtd_days": 7,
     "inputs_through": {
-     "DGS10": "2026-12-08",
-     "DGS2": "2026-12-08"
+     "DGS10": "2026-12-09",
+     "DGS2": "2026-12-09"
     },
     "inputs_days": {
-     "DGS10": 6,
-     "DGS2": 6
+     "DGS10": 7,
+     "DGS2": 7
     },
     "left_out_after_cutoff": {
      "DGS10": 0,
      "DGS2": 0
     }
    },
-   "sha256": "2ee661d216b4a0f4e3a734b283a036e5473c4dd343f66fbe7f428860c9782505"
+   "sha256": "54667e607305dbf669c1757aff76574a8c8c73c08b938bc0ad13a18f5ca74a86"
   },
   "credit": {
    "file": "credit.csv",
@@ -385,19 +385,19 @@
     "BAA10Y": "2026-11"
    },
    "provisional": {
-    "date": "2026-12-08",
-    "mtd_days": 6,
+    "date": "2026-12-09",
+    "mtd_days": 7,
     "inputs_through": {
-     "BAA10Y": "2026-12-08"
+     "BAA10Y": "2026-12-09"
     },
     "inputs_days": {
-     "BAA10Y": 6
+     "BAA10Y": 7
     },
     "left_out_after_cutoff": {
      "BAA10Y": 0
     }
    },
-   "sha256": "7c7fa5bd74912b3a2a598fa8385a48b70960abca96dcb686ce3f48450b20e532"
+   "sha256": "da956179f1bfd9fcaa9b4a04de6df0654bc2842d517544c9968a0047fc7333a3"
   }
  },
  "approval": null,
